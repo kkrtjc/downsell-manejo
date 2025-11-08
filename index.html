@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFERTA EXCLUSIVA: APENAS AGORA  - 30% de Desconto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset e Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .codigo-vermelho {
+            /* A propriedade 'color' muda a cor do texto */
+            color: #FF0000;
+            /* Outros estilos comuns para blocos de código */
+            background-color: #272727;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            color: #fff;
+            background: #0a0e27;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Utilidades (Simulação de Tailwind) */
+        .max-w-6xl {
+            max-width: 72rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .px-4 {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        .py-4 {
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+
+        .py-16 {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+
+        .py-20 {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .justify-center {
+            justify-content: center;
+        }
+
+        .flex-wrap {
+            flex-wrap: wrap;
+        }
+
+        .flex-col {
+            flex-direction: column;
+        }
+
+        .gap-4 {
+            gap: 1rem;
+        }
+
+        .gap-2 {
+            gap: 0.5rem;
+        }
+
+        .gap-3 {
+            gap: 0.75rem;
+        }
+
+        .space-y-6 > * + * {
+            margin-top: 1.5rem;
+        }
+
+        .space-y-2 > * + * {
+            margin-top: 0.5rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .text-white {
+            color: #fff;
+        }
+
+        .text-gray-300 {
+            color: #d1d5db;
+        }
+
+        .text-gray-400 {
+            color: #9ca3af;
+        }
+
+        .text-gray-500 {
+            color: #6b7280;
+        }
+
+        .text-red-400 {
+            color: #f87171;
+        }
+
+        .text-sm {
+            font-size: 0.875rem;
+        }
+
+        .text-xs {
+            font-size: 0.75rem;
+        }
+
+        .text-lg {
+            font-size: 1.125rem;
+        }
+
+        .text-xl {
+            font-size: 1.25rem;
+        }
+
+        .text-2xl {
+            font-size: 1.5rem;
+        }
+
+        .text-3xl {
+            font-size: 1.875rem;
+        }
+
+        .text-4xl {
+            font-size: 2.25rem;
+        }
+
+        .text-5xl {
+            font-size: 3rem;
+        }
+
+        .text-6xl {
+            font-size: 3.75rem;
+        }
+
+        .text-7xl {
+            font-size: 4.5rem;
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .font-black {
+            font-weight: 900;
+        }
+
+        .uppercase {
+            text-transform: uppercase;
+        }
+
+        .tracking-wider {
+            letter-spacing: 0.05em;
+        }
+
+        .leading-tight {
+            line-height: 1.25;
+        }
+
+        .leading-relaxed {
+            line-height: 1.625;
+        }
+
+        .rounded-full {
+            border-radius: 9999px;
+        }
+
+        .rounded-lg {
+            border-radius: 0.5rem;
+        }
+
+        .rounded {
+            border-radius: 0.25rem;
+        }
+
+        .min-w-8 {
+            min-width: 2rem;
+        }
+
+        .shadow-2xl {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .drop-shadow-lg {
+            filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.04)) drop-shadow(0 4px 3px rgba(0, 0, 0, 0.1));
+        }
+
+        .border-b {
+            border-bottom-width: 1px;
+        }
+
+        .border-t {
+            border-top-width: 1px;
+        }
+
+        .border {
+            border-width: 1px;
+        }
+
+        .border-l-4 {
+            border-left-width: 4px;
+        }
+
+        .z-50 {
+            z-index: 50;
+        }
+
+        .relative {
+            position: relative;
+        }
+
+        .absolute {
+            position: absolute;
+        }
+
+        .inset-0 {
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+        }
+
+        .opacity-20 {
+            opacity: 0.2;
+        }
+
+        .pointer-events-none {
+            pointer-events: none;
+        }
+
+        .sticky {
+            position: sticky;
+        }
+
+        .top-0 {
+            top: 0;
+        }
+
+        .transform {
+            transform: var(--tw-transform);
+        }
+
+        .transition-all {
+            transition-property: all;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 150ms;
+        }
+
+        .duration-200 {
+            transition-duration: 200ms;
+        }
+
+        .hover\:scale-105:hover {
+            transform: scale(1.05);
+        }
+
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: .5;
+            }
+        }
+
+        .line-through {
+            text-decoration: line-through;
+        }
+
+        /* Cores e Gradientes */
+        .bg-gradient-to-r-blue-orange {
+            background: linear-gradient(to right, #1a2f5a, #1f3a6f);
+        }
+
+        .border-orange-500\/30 {
+            border-color: rgba(249, 115, 22, 0.3);
+        }
+
+        .text-orange-400 {
+            color: #fb923c;
+        }
+
+        .bg-orange-500\/20 {
+            background-color: rgba(249, 115, 22, 0.2);
+        }
+
+        .border-orange-500\/40 {
+            border-color: rgba(249, 115, 22, 0.4);
+        }
+
+        .text-orange-300 {
+            color: #fdba74;
+        }
+
+        .bg-orange-500\/30 {
+            background-color: rgba(249, 115, 22, 0.3);
+        }
+
+        .bg-gradient-to-r-orange-400-500 {
+            background: linear-gradient(to right, #fb923c, #f97316);
+        }
+
+        .text-slate-900 {
+            color: #0f172a;
+        }
+
+        .bg-red-600 {
+            background-color: #dc2626;
+        }
+
+        .bg-clip-text {
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .bg-gradient-to-r-orange-400-500-clip {
+            background-image: linear-gradient(to right, #fb923c, #f97316);
+        }
+
+        .bg-gradient-to-r-orange-500-600 {
+            background: linear-gradient(to right, #f97316, #ea580c);
+        }
+
+        .hover\:from-orange-600:hover {
+            background-image: linear-gradient(to right, #ea580c, #c2410c);
+        }
+
+        .hover\:to-orange-700:hover {
+            background-image: linear-gradient(to right, #ea580c, #c2410c);
+        }
+
+        .bg-slate-800\/50 {
+            background-color: rgba(30, 41, 59, 0.5);
+        }
+
+        .bg-gradient-to-r-blue-900-40 {
+            background: linear-gradient(to right, rgba(30, 58, 138, 0.4), rgba(30, 58, 138, 0.4));
+        }
+
+        .border-orange-500 {
+            border-color: #f97316;
+        }
+
+        .bg-gradient-to-r-red-orange-20 {
+            background: linear-gradient(to right, rgba(127, 29, 29, 0.2), rgba(120, 53, 15, 0.2));
+        }
+
+        .border-y-2 {
+            border-top-width: 2px;
+            border-bottom-width: 2px;
+        }
+
+        .border-orange-500\/50 {
+            border-color: rgba(249, 115, 22, 0.5);
+        }
+
+        .bg-red-900\/30 {
+            background-color: rgba(127, 29, 29, 0.3);
+        }
+
+        .border-red-500\/50 {
+            border-color: rgba(239, 68, 68, 0.5);
+        }
+
+        .bg-blue-900\/30 {
+            background-color: rgba(30, 58, 138, 0.3);
+        }
+
+        .border-blue-500\/50 {
+            border-color: rgba(59, 130, 246, 0.5);
+        }
+
+        .bg-slate-900 {
+            background-color: #0f172a;
+        }
+
+        .border-slate-700 {
+            border-color: #334155;
+        }
+
+        /* Ícones */
+        .icon {
+            width: 1rem;
+            height: 1rem;
+            display: inline-block;
+            vertical-align: middle;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .icon-lg {
+            width: 2rem;
+            height: 2rem;
+        }
+
+        /* Estilos Específicos */
+        .header-content {
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .timer-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(249, 115, 22, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(249, 115, 22, 0.4);
+        }
+
+        .timer-unit {
+            background-color: rgba(249, 115, 22, 0.3);
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            text-align: center;
+            min-width: 2rem;
+        }
+
+        .hero-title .highlight {
+            background-image: linear-gradient(to right, #fb923c, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 1rem 2rem;
+            background: linear-gradient(to right, #f97316, #ea580c);
+            color: #fff;
+            font-weight: 900;
+            font-size: 1.125rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+            .cta-button:hover {
+                background: linear-gradient(to right, #ea580c, #c2410c);
+                transform: scale(1.05);
+            }
+
+        .benefit-card {
+            background: linear-gradient(to right, rgba(30, 58, 138, 0.4), rgba(30, 58, 138, 0.4));
+            border-left: 4px solid #f97316;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            transition: box-shadow 0.3s;
+        }
+
+            .benefit-card:hover {
+                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            }
+
+        /* Estilos da Capa do E-book */
+        .ebook-cover-container {
+            display: flex;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+
+        .ebook-cover {
+            width: 300px;
+            max-width: 100%;
+            height: auto;
+            border: 3px solid #f97316;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3), 0 0 20px rgba(249, 115, 22, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+            .ebook-cover:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 20px 40px rgba(249, 115, 22, 0.5), 0 0 30px rgba(249, 115, 22, 0.2);
+                border-color: #fdba74;
+            }
+
+        /* ===== NOVO DESIGN DE MOLDURAS ===== */
+
+        /* Moldura Externa - Prata/Platina com aspecto profissional */
+        .moldura-externa {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 25px;
+            /* Borda com gradiente sutil de prata/platina */
+            border: 8px solid;
+            border-image-slice: 1;
+            border-image-source: linear-gradient(135deg, #e8e8e8, #c0c0c0, #a8a8a8, #c0c0c0, #e8e8e8);
+            /* Sombra profunda e elegante */
+            box-shadow: 0 0 40px rgba(200, 200, 200, 0.3), 0 0 20px rgba(150, 150, 150, 0.2) inset, 0 10px 30px rgba(0, 0, 0, 0.4);
+            /* Fundo escuro e sofisticado */
+            background: linear-gradient(135deg, #0f1419, #141820);
+            border-radius: 12px;
+        }
+
+        /* Molduras Internas - Azul Marinho Profissional */
+        .moldura-interna {
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            /* Fundo azul marinho profissional com gradiente sutil */
+            background: linear-gradient(135deg, #1a2a4a, #1f3555);
+            /* Borda em azul profundo */
+            border: 2px solid #2d4a7a;
+            /* Sombra elegante e profunda */
+            box-shadow: 0 0 15px rgba(45, 74, 122, 0.4), 0 4px 12px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+            /* Efeito de brilho sutil nas molduras internas */
+            .moldura-interna::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                height: 1px;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                pointer-events: none;
+            }
+
+            .moldura-interna:last-child {
+                margin-bottom: 0;
+            }
+
+        /* Conteúdo dentro das molduras */
+        .conteudo-moldurado {
+            padding: 0;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Responsividade */
+        @media (min-width: 768px) {
+            .md\:text-5xl {
+                font-size: 3rem;
+            }
+
+            .md\:w-auto {
+                width: auto;
+            }
+
+            .md\:text-7xl {
+                font-size: 4.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="min-h-screen text-white overflow-x-hidden">
+
+        <!-- MOLDURA EXTERNA PROFISSIONAL (Início) -->
+        <div class="moldura-externa">
+            <div class="conteudo-moldurado">
+
+                <!-- MOLDURA INTERNA 1: OFERTA E URGÊNCIA -->
+                <div class="moldura-interna">
+
+                    <!-- HEADER COM TIMER -->
+                    <header class="sticky top-0 z-50 bg-gradient-to-r-blue-orange shadow-2xl border-b border-orange-500/30">
+                        <div class="header-content">
+                            <div class="text-2xl font-black tracking-wider text-orange-400">
+                                MANEJO DE ELITE
+                            </div>
+                            <div class="timer-badge">
+                                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                                <span class="text-xs font-bold uppercase tracking-wider text-orange-300">Oferta Expira em:</span>
+                                <div class="flex gap-2 font-bold text-sm" id="timer">
+                                    <span class="timer-unit" id="hours">00</span>
+                                    <span>:</span>
+                                    <span class="timer-unit" id="minutes">00</span>
+                                    <span>:</span>
+                                    <span class="timer-unit" id="seconds">00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <!-- HERO SECTION -->
+                    <section class="relative py-16 px-4 text-center">
+                        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background: radial-gradient(circle at 50% 50%, rgba(249, 115, 22, 0.1) 0%, transparent 70%);"></div>
+                        <div class="max-w-3xl mx-auto relative z-10">
+                            <!-- Badge Downsell -->
+                            <div class="flex items-center justify-center gap-2 mb-6">
+                                <div class="bg-gradient-to-r-orange-400-500 text-slate-900 px-4 py-2 rounded-full text-xs font-black uppercase tracking-wider shadow-lg">
+                                    ⚡ Oferta Exclusiva de PROMOÇÃO
+                                </div>
+                                <div class="bg-red-600 text-white px-3 py-2 rounded-full text-xs font-black uppercase tracking-wider animate-pulse shadow-lg">
+                                    Última Chance
+                                </div>
+                            </div>
+
+                            <!-- Título Principal -->
+                            <h1 class="text-4xl md:text-5xl font-black mb-6 leading-tight">
+                                Voce tem certeza que vai recusar?
+
+                                <br>
+
+                                <p class="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
+                                    Vou fazer uma oferta única e exclusiva para VOCE que ja comprou.
+                                </p>
+                                <br />
+
+                                <p class="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
+                                    Você tem apenas 24 horas para aproveitar o maior desconto que jamais ofereceremos.
+                                </p>
+
+
+                                <span class="hero-title highlight">
+                                    -30% AGORA
+                                </span>
+                            </h1>
+
+                            <!-- CAPA DO E-BOOK -->
+                            <div class="ebook-cover-container">
+                                <img src="ebook_cover.png" alt="Capa do E-book Manejo de Elite de Galinhas" class="ebook-cover">
+                            </div>
+
+                            <!-- CTA Principal -->
+                            <div class="flex flex-col items-center gap-4 mb-8">
+                                <a href="#" class="cta-button md:w-auto">
+                                    ✓ SIM, QUERO O DESCONTO DE 30%!
+                                </a>
+                                <p class="text-sm text-red-400 font-bold flex items-center gap-2">
+                                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" /></svg>
+                                    Saia desta página e perde a oferta para sempre.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <!-- MOLDURA INTERNA 1: FIM -->
+                <!-- MOLDURA INTERNA 2: BENEFÍCIOS E URGÊNCIA REFORÇADA -->
+                <div class="moldura-interna">
+
+                    <!-- SEÇÃO DE COMPLEMENTARIDADE SIMPLIFICADA -->
+                    <section class="py-16 px-4 bg-slate-800/50">
+                        <div class="max-w-3xl mx-auto">
+                            <h2 class="text-3xl md:text-4xl font-black text-center mb-12 text-white">
+                                Por Que Você Precisa Disso <span class="text-orange-400">AGORA</span>
+                            </h2>
+
+                            <div class="space-y-6">
+                                <!-- Card 1 -->
+                                <div class="benefit-card flex items-start gap-4">
+                                    <svg class="icon icon-lg text-orange-400 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+                                    <div>
+                                        <h3 class="text-xl font-black mb-2 text-white">Infraestrutura de Elite</h3>
+                                        <p class="text-gray-300 leading-relaxed">
+                                            Aprenda medidas que <strong>multiplica a saúde</strong> das suas aves.
+                                            Localização, ventilação, espaço ideal e poleiros que garantem <strong>ovos limpos</strong> e <strong>máxima produtividade</strong>.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="benefit-card flex items-start gap-4">
+                                    <svg class="icon icon-lg text-orange-400 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>
+                                    <div>
+                                        <h3 class="text-xl font-black mb-2 text-white">Higiene que Elimina Riscos</h3>
+                                        <p class="text-gray-300 leading-relaxed">
+                                            A rotina de higiene rigorosa que <strong>previne 90% dos problemas</strong>.
+                                            Cal virgem, bebedouros niple, limpeza profunda — tudo o que você precisa para <strong>parar de apagar incêndios</strong>.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="benefit-card flex items-start gap-4">
+                                    <svg class="icon icon-lg text-orange-400 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                                    <div>
+                                        <h3 class="text-xl font-black mb-2 text-white">Rotina Diária Pronta para Aplicar</h3>
+                                        <p class="text-gray-300 leading-relaxed">
+                                            O cronograma exato (Manhã, Tarde, Final da Tarde) com <strong>alimentação otimizada</strong> e <strong>observação de sinais</strong>.
+                                            Você terá a <strong>rotina de elite pronta para usar hoje</strong>.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SEÇÃO DE URGÊNCIA E PRIORIDADE -->
+                    <section class="py-16 px-4 bg-gradient-to-r-red-orange-20 border-y-2 border-orange-500/50">
+                        <div class="max-w-3xl mx-auto">
+                            <h2 class="text-3xl font-black text-center mb-8 text-white">
+                                ⚠️ Por Que Isto Nunca Mais Vai Acontecer
+                            </h2>
+
+                            <div class="bg-red-900/30 border-2 border-red-500/50 rounded-lg p-8 text-center">
+                                <p class="text-lg text-gray-200 mb-4 leading-relaxed">
+                                    Esta é uma <strong>oferta única de promoção </strong>. Ela foi liberada <strong>APENAS para você</strong>,
+                                    neste exato momento, como uma segunda chance com <strong>30% de desconto</strong>.
+                                </p>
+                                <p class="text-xl font-black text-orange-400 mb-4">
+                                    Se você sair desta página, esta oferta será <strong>PERDIDA PARA SEMPRE</strong>.
+                                </p>
+                                <p class="text-gray-300">
+                                    Nunca mais ofereceremos este desconto. Isto é uma cortesia única para quem já confia no nosso trabalho.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <!-- MOLDURA INTERNA 2: FIM -->
+                <!-- MOLDURA INTERNA 3: PREÇO E FINAL CTA -->
+                <div class="moldura-interna">
+
+                    <!-- PREÇO E CTA FINAL -->
+                    <section class="py-20 px-4 text-center">
+                        <div class="max-w-3xl mx-auto">
+                            <h2 class="text-2xl font-black text-gray-300 mb-4">APENAS POR</h2>
+
+                            <!-- Preço com Desconto -->
+                            <div class="mb-8">
+                                <div class="text-6xl md:text-7xl font-black text-orange-400 drop-shadow-lg mb-2">
+                                    R$ 38,43
+                                </div>
+                                <p class="text-gray-400 text-lg">
+                                    <span class="line-through">R$ 54,90</span> — 30% de desconto
+                                </p>
+                            </div>
+
+                            <!-- Benefícios Rápidos -->
+                            <div class="bg-blue-900/30 border border-blue-500/50 rounded-lg p-6 mb-8 text-left">
+                                <p class="font-black text-white mb-4">✓ O que você recebe:</p>
+                                <ul class="space-y-2 text-gray-300" style="list-style: none;">
+                                    <li>✓ Guia completo de Infraestrutura de Elite</li>
+                                    <li>✓ Rotina de Higiene e Biosseguridade</li>
+                                    <li>✓ Cronograma Diário Pronto para Aplicar</li>
+                                    <li>✓ Acesso imediato (sem espera)</li>
+                                </ul>
+                            </div>
+
+                            <!-- CTA Final -->
+                            <a href="#" class="cta-button md:w-auto mb-6" style="font-size: 1.25rem; padding: 1.25rem 3rem;">
+                                ✓ APROVEITAR DESCONTO AGORA
+                            </a>
+
+                            <!-- Aviso Final -->
+                            <p class="text-sm text-red-400 font-bold mb-4 flex items-center justify-center gap-2">
+                                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" /></svg>
+                                Se você fechar esta página, você perde o acesso a este desconto para sempre.
+                            </p>
+
+                            <!-- Garantia -->
+                            <p class="text-xs text-gray-500">
+                                Oferta exclusiva para clientes VIP. Válida por 24 horas.
+                            </p>
+                        </div>
+                    </section>
+                </div>
+                <!-- MOLDURA INTERNA 3: FIM -->
+                <!-- FOOTER -->
+                <footer class="bg-slate-900 border-t border-slate-700 py-8 px-4 text-center text-gray-500 text-sm">
+                    <p>&copy; 2025 GALOS MURA BRASIL. Todos os direitos reservados.</p>
+                    <p>Esta é uma oferta exclusiva e única para clientes VIP. Válida por 24 horas.</p>
+                </footer>
+
+            </div>
+        </div>
+        <!-- MOLDURA EXTERNA PROFISSIONAL (Fim) -->
+
+    </div>
+
+    <script>
+        // Lógica do Timer
+        function formatTime(num) {
+            return String(num).padStart(2, '0');
+        }
+
+
+        function startTimer(durationInSeconds) {
+            let timer = durationInSeconds;
+            const hoursDisplay = document.getElementById('hours');
+            const minutesDisplay = document.getElementById('minutes');
+            const secondsDisplay = document.getElementById('seconds');
+            const timerElement = document.getElementById('timer');
+
+            if (!hoursDisplay || !minutesDisplay || !secondsDisplay) {
+                console.error("Elementos do timer não encontrados.");
+                return;
+            }
+
+
+            const interval = setInterval(function () {
+                if (timer < 0) {
+                    clearInterval(interval);
+                    timerElement.innerHTML = '<span style="color: #dc2626; font-size: 1rem;">EXPIRADA</span>';
+                    document.querySelectorAll('.cta-button').forEach(btn => {
+                        btn.style.pointerEvents = 'none';
+                        btn.style.opacity = '0.5';
+                        btn.textContent = 'OFERTA EXPIRADA';
+                    });
+                    return;
+                }
+
+                const hours = parseInt(timer / 3600, 10);
+                const minutes = parseInt((timer % 3600) / 60, 10);
+                const seconds = parseInt(timer % 60, 10);
+
+                hoursDisplay.textContent = formatTime(hours);
+                minutesDisplay.textContent = formatTime(minutes);
+                secondsDisplay.textContent = formatTime(seconds);
+
+                timer--;
+            }, 1000);
+        }
+
+        // Inicia o timer com 24 horas (86400 segundos)
+        window.addEventListener('load', function () {
+            const twentyFourHours = 86400;
+            startTimer(twentyFourHours);
+        });
+    </script>
+
+</body>
+</html>
